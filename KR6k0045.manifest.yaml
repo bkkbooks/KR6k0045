@@ -1,0 +1,277 @@
+canonical_identifier: bkk:krp/KR6k0045/v1
+canonical_location: https://kanripo.org/bkk/KR6k0045/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 鼻奈耶
+  identifiers:
+    alt_id:
+    - T24n1464
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T24/T24n1464.xml
+    old_id: T24n1464
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 宮
+  label: 宮
+  source_xml_id: wit3
+- short: 明
+  label: 明
+  source_xml_id: wit4
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 磧-CB
+  label: 磧-CB
+  source_xml_id: wit7
+- short: 麗-CB
+  label: 麗-CB
+  source_xml_id: wit5
+- short: ？
+  label: ？
+  source_xml_id: wit8
+- short: 聖
+  label: 聖
+  source_xml_id: wit9
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0045_000.yaml, hash: 'sha256:1184d4eea566a822c7b3d5fdf6afd20c241b3114cfa171797d83632a1aa87156'}
+  - {seq: 1, filename: KR6k0045_001.yaml, hash: 'sha256:e77440fda37634d53fde76b797f444bb497ed8d66b9145a87daefc72c098174f'}
+  - {seq: 2, filename: KR6k0045_002.yaml, hash: 'sha256:474b05b43b85e327e507c28e1eb7f20339198d4b7da902f88bab2d6cae6a04f6'}
+  - {seq: 3, filename: KR6k0045_003.yaml, hash: 'sha256:e925d392994fe60eea1a39536ec301ad125a39e6b75221fa3e0ba091d496227d'}
+  - {seq: 4, filename: KR6k0045_004.yaml, hash: 'sha256:68dd0cf18a43017d59bc6554cc9567599ef5ae3c100b8c7668d293e63618508a'}
+  - {seq: 5, filename: KR6k0045_005.yaml, hash: 'sha256:b5b31cadebbb39efcc13edb293ebde10e94e9ba487fcb1fce4180c4833f86ba1'}
+  - {seq: 6, filename: KR6k0045_006.yaml, hash: 'sha256:16928838b427c62a8e7e7b3b710f7be85a79ac536b29dfc1da27995c2e2340ae'}
+  - {seq: 7, filename: KR6k0045_007.yaml, hash: 'sha256:f81341b1608e1496b49277855cea1e3c429c0b5fc11f02de4c2a2ee5b4289a31'}
+  - {seq: 8, filename: KR6k0045_008.yaml, hash: 'sha256:454af1ff21d593ed0afe1bd406c296fbf62447cdecee487c7e778b2f1b733e1b'}
+  - {seq: 9, filename: KR6k0045_009.yaml, hash: 'sha256:b817209b186a3eb47c7d9c1311dfc6621c1f7d03649caac74445170a0a02c8d6'}
+  - {seq: 10, filename: KR6k0045_010.yaml, hash: 'sha256:50e9f0d29eb38e0f8f0711303e8039407d313f4f60610eb97ec28428a3d4be27'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6k0045_000.markers.yaml, hash: 'sha256:34318a7f04f8b035c3c3d5823d4dd28ff4749162cc0c674181ec689930398a5d'}
+  - {seq: 1, role: markers, filename: assets/KR6k0045_001.markers.yaml, hash: 'sha256:b2bebfcdd9580f3ec9264240568a42bfb5048d0c5afdcf781aacdb9265d83bc7'}
+  - {seq: 2, role: markers, filename: assets/KR6k0045_002.markers.yaml, hash: 'sha256:31e150b80027712758cb79b53b8f7a4d3c54152314bc64fce18634afbdbdd25a'}
+  - {seq: 3, role: markers, filename: assets/KR6k0045_003.markers.yaml, hash: 'sha256:0b98c033bd9a8c0a1c5a7b6b7f77ebf0491f8d14f0e65b3559232e844be1e41e'}
+  - {seq: 4, role: markers, filename: assets/KR6k0045_004.markers.yaml, hash: 'sha256:13deace902dd472df24a2e3ac5b1a49135f376156ff4d63d1f265611b803b538'}
+  - {seq: 5, role: markers, filename: assets/KR6k0045_005.markers.yaml, hash: 'sha256:a7c113e538bc1bbade90dd6154ccd20c37905b550160a95e5dd4ba99be125b35'}
+  - {seq: 6, role: markers, filename: assets/KR6k0045_006.markers.yaml, hash: 'sha256:a979d33bbe2f95c57db4b779762ce1015d863fecb33d2c302ca9f5ab5ce18ca0'}
+  - {seq: 7, role: markers, filename: assets/KR6k0045_007.markers.yaml, hash: 'sha256:03b4a5c9fe5dbec70d55d7905764969ad949189961cacae7e2da72ad48971a6c'}
+  - {seq: 8, role: markers, filename: assets/KR6k0045_008.markers.yaml, hash: 'sha256:2c52e3506c134959cbdb06fba724e75c83358bd3629f0d9636755413fe488777'}
+  - {seq: 9, role: markers, filename: assets/KR6k0045_009.markers.yaml, hash: 'sha256:4090f61d995dd09bc32dd5e025f32851de5040f25f4bae767673eb3e7a4da8b0'}
+  - {seq: 10, role: markers, filename: assets/KR6k0045_010.markers.yaml, hash: 'sha256:1024ca1fbf64894d78ea3db155dcbc0e6842afb4dbaaf4dd9abda282ec826af3'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6k0045_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0045_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 8617
+  label: '鼻奈耶卷第一鼻秦言去，奈耶秦言真也，去若干非而就真，故言真
+
+    也，降伏此心、息此心、忍不起，故曰真也。降伏戒也，息定也，忍智也'
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0045_T_001-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 波羅夷法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0045_T_001-mulu-2
+    span:
+    - body
+    - 10
+    - 10
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0045_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 4535
+  label: 鼻奈耶卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0045_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 6223
+  label: 鼻奈耶卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0045_T_003-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 僧殘法
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0045_T_003-mulu-2
+    span:
+    - body
+    - 10
+    - 10
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6k0045_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 5847
+  label: 鼻奈耶卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6k0045_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 7346
+  label: 鼻奈耶卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6k0045_T_006-juan-start
+    span:
+    - body
+    - 0
+    - 6536
+  label: 鼻奈耶卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6k0045_T_006-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 二不定及三十捨墮法
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6k0045_T_007-juan-start
+    span:
+    - body
+    - 0
+    - 8031
+  label: 鼻奈耶卷第七
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6k0045_T_007-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 波逸提法
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6k0045_T_007-mulu-2
+    span:
+    - body
+    - 11
+    - 11
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6k0045_T_008-juan-start
+    span:
+    - body
+    - 0
+    - 3934
+  label: 鼻奈耶卷第八
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0045_T_009-juan-start
+    span:
+    - body
+    - 0
+    - 8117
+  label: 鼻奈耶卷第九
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6k0045_T_010-juan-start
+    span:
+    - body
+    - 0
+    - 9113
+  label: 鼻奈耶卷第十
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6k0045_T_010-mulu-1
+    span:
+    - body
+    - 1334
+    - 1334
+  label: 𤿺麗提舍尼
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6k0045_T_010-mulu-2
+    span:
+    - body
+    - 2275
+    - 2275
+  label: 尸叉罽賴尼
+  type: mulu
+  level: 1
+hash: sha256:542b1341b910235d4d464c978626b18d534fca2ad0f237bbcc5e4ac09d42bf8a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
